@@ -1,0 +1,12 @@
+EcoCampusAlert/node_modules/
+EcoCampusAlert/.expo/
+EcoCampusAlert/dist/
+EcoCampusAlert/web-build/
+npm-debug.log*
+optimizer/target/
+*.class
+*.jar
+*.war
+.DS_Store
+.vscode/
+.idea/
